@@ -1,0 +1,56 @@
+{
+  "scope": "flow",
+  "platform": "Android",
+  "app": "Telekom Cloud Storage",
+  "flows": [
+    {
+      "channel": "Web",
+      "source": "“Sigurnosna kopija vaših dokumenata” on the Cloud Storage page",
+      "headline": "Back up this phone to your Telekom cloud",
+      "paywall_opens_on": "+20 GB for 0,70 € a month, after a space meter shows 6.5 GB against 5 GB free",
+      "note": "asks “What should we back up?” and switches on Upload novih media and Samo preko WiFi-a before the account"
+    },
+    {
+      "channel": "Web",
+      "source": "“Šaljite i primajte velika dokumenta” on the Cloud Storage page",
+      "headline": "Send files too big for email, with one link",
+      "paywall_opens_on": "+100 GB for 2,00 € a month, after their first download link",
+      "note": "counts how many files like theirs each plan holds"
+    },
+    {
+      "channel": "Web",
+      "source": "“Zajednički radite” on the Cloud Storage page",
+      "headline": "One disk for your whole team",
+      "paywall_opens_on": "a team total: Administrator package free, 2,60 € per extra user, +100 GB for 2,00 €",
+      "note": "on close offers the free Administrator package instead"
+    }
+  ],
+  "prices": {
+    "free": "5 GB (Administrator package)",
+    "monthly": "+20 GB 0,70 € · +100 GB 2 € · +200 GB 3,3 € · extra user 2,6 €",
+    "yearly": "none published",
+    "trial": "none",
+    "source": "Cloud Storage price list on telekomcloud.me (Business Marketplace), prices without VAT"
+  },
+  "today": {
+    "text": "every install opens on CLOUD STORAGE, then PRIJAVI SE or NAPRAVI NALOG with Business Marketplace details, and the app never offers more space",
+    "source": "audit_frames"
+  },
+  "asks": ["What should we back up?", "What do you send most?", "Who will use the disk?"],
+  "paywall": {
+    "headline": "6.5 GB to back up. 5 GB is free.",
+    "uses_answers": true
+  },
+  "rebuild": "each promise on the Cloud Storage page opens its own first launch: one question, a first win before the account, NAPRAVI NALOG third, and more space offered where it runs out",
+  "ads": "no ads promote the app; the six active Meta ads of Crnogorski Telekom in Montenegro sell telco offers and link to telekom.me or Instagram",
+  "ideas": [
+    {"n": 1, "title": "Ask what they came to do", "screen": "One question", "outcome": "CR +5–10%"},
+    {"n": 2, "title": "A first win before the account", "screen": "First win", "outcome": "CR +10–20%"},
+    {"n": 3, "title": "Ask for the account after the win", "screen": "Account", "outcome": "CR +5–10% · ARPU +10–17%"},
+    {"n": 4, "title": "Sell more space where it runs out", "screen": "Paywall", "outcome": "CR +10–20% · ARPU +5–10%"},
+    {"n": 5, "title": "Catch the close with a smaller plan", "screen": "On close", "outcome": "CR +5–10%"}
+  ],
+  "outcome": {"paid_upgrades": "+10–20%", "arpu": "+10–15%"},
+  "languages": ["EN", "ME"],
+  "liveUrl": "https://eddieatadapty.github.io/telekom-flow-rebuild/"
+}
